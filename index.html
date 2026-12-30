@@ -1,35 +1,756 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>KCC BARDAHA | Official Cricket Team</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #172033;
+}
+
+header {
+    background: #071d35;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+header h1 {
+    color: #ffc107;
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+nav {
+    background: #102e50;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 8px;
+    display: inline-block;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffc107;
+}
+
+.hero {
+    background: linear-gradient(135deg, #071d35, #1763a5);
+    color: white;
+    text-align: center;
+    padding: 75px 20px;
+}
+
+.hero h2 {
+    font-size: 36px;
+}
+
+.hero p {
+    font-size: 18px;
+}
+
+section {
+    padding: 45px 20px;
+    max-width: 1150px;
+    margin: auto;
+}
+
+section h2 {
+    text-align: center;
+    color: #102e50;
+    margin-bottom: 30px;
+}
+
+.players {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+}
+
+.player-card {
+    background: white;
+    border-radius: 14px;
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0 4px 15px #00000015;
+}
+
+.player-card h3 {
+    margin-bottom: 8px;
+}
+
+.avatar {
+    background: #102e50;
+    color: #ffc107;
+    width: 85px;
+    height: 85px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 15px;
+    font-size: 38px;
+}
+
+.role {
+    color: #64748b;
+    margin-bottom: 15px;
+}
+
+.badge {
+    display: inline-block;
+    background: #ffc107;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+button {
+    background: #ffc107;
+    color: #071d35;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #e5ad00;
+}
+
+.panel {
+    background: white;
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px #00000015;
+    max-width: 850px;
+    margin: 20px auto;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+.form-field {
+    margin-bottom: 15px;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 15px;
+}
+
+.stat {
+    background: #102e50;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.stat strong {
+    display: block;
+    color: #ffc107;
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+
+.stat span {
+    font-size: 13px;
+}
+
+.social {
+    background: #071d35;
+    color: white;
+    text-align: center;
+    max-width: none;
+}
+
+.social h2 {
+    color: #ffc107;
+}
+
+.social-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.social-buttons a {
+    color: white;
+    text-decoration: none;
+    padding: 15px 25px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.facebook {
+    background: #1877f2;
+}
+
+.youtube {
+    background: #ff0000;
+}
+
+footer {
+    background: #041426;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+.message {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+@media(max-width: 600px) {
+    header h1 {
+        font-size: 28px;
+    }
+
+    .hero h2 {
+        font-size: 27px;
+    }
+}
+</style>
 </head>
-<body> 
-  <h2>Hello guys</h2>
-   <a href="google.html">BCC details</a>
-   <hr/>
-    <a href="https://www.youtube.com/@BCCBardhacricketclub">
-   bcc youtube
-   <img src="bcc.jpg" alt="BCC YOUTUbe"> </a>
-    <br />
-    <hr/>
-    <a href="https://www.facebook.com/"> facebook</a>
-    <br />
-    <hr/>
-    <a href="/hello.html">Go to hello</a>
-    <hr/>
-    <img src="image.webp"
-    alt="notebook"/>
-    <hr/>
-    <B>BAT</B>
-    <br/>
-    <I>ball</I>
-    <BR/>
-    <u>cricket</u>
-    <BR/>
-    <big>this game is big</big>
-   <hr/>
-    <small>others are small</small>
-    <BR/>
+
+<body>
+
+<header>
+    <h1>🏏 KCC BARDAHA</h1>
+    <p>Official Cricket Team Website</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#players">Players</a>
+    <a href="#statistics">Statistics</a>
+    <a href="#admin">Add Stats</a>
+    <a href="#social">Social</a>
+</nav>
+
+<section class="hero" id="home">
+    <h2>Welcome to KCC BARDAHA</h2>
+    <p>Cricket, teamwork and passion from Bardaha.</p>
+</section>
+
+<section id="players">
+    <h2>Our Players</h2>
+    <div class="players" id="playerCards"></div>
+</section>
+
+<section id="statistics">
+    <h2>Player Statistics</h2>
+    <div class="panel">
+        <div class="form-field">
+            <label for="statsPlayer">Select Player</label>
+            <select id="statsPlayer"></select>
+        </div>
+        <div class="stats-grid" id="statsOutput"></div>
+    </div>
+</section>
+
+<section id="admin">
+    <h2>Add Match Performance</h2>
+    <div class="panel">
+        <div class="form-grid">
+            <div class="form-field">
+                <label for="matchPlayer">Player</label>
+                <select id="matchPlayer"></select>
+            </div>
+            <div class="form-field">
+                <label for="runs">Runs</label>
+                <input type="number" id="runs" min="0" value="0">
+            </div>
+            <div class="form-field">
+                <label for="balls">Balls Faced</label>
+                <input type="number" id="balls" min="0" value="0">
+            </div>
+            <div class="form-field">
+                <label for="fours">Fours</label>
+                <input type="number" id="fours" min="0" value="0">
+            </div>
+            <div class="form-field">
+                <label for="sixes">Sixes</label>
+                <input type="number" id="sixes" min="0" value="0">
+            </div>
+            <div class="form-field">
+                <label for="wickets">Wickets</label>
+                <input type="number" id="wickets" min="0" value="0">
+            </div>
+            <div class="form-field">
+                <label for="ballsBowled">Balls Bowled</label>
+                <input type="number" id="ballsBowled" min="0" value="0">
+            </div>
+            <div class="form-field">
+                <label for="runsConceded">Runs Conceded</label>
+                <input type="number" id="runsConceded" min="0" value="0">
+            </div>
+            <div class="form-field">
+                <label for="dismissed">Dismissed</label>
+                <select id="dismissed">
+                    <option value="1">Yes</option>
+                    <option value="0">No</option>
+                </select>
+            </div>
+        </div>
+
+        <button type="button" id="saveMatch">Save Match Performance</button>
+        <p class="message" id="message" aria-live="polite"></p>
+    </div>
+</section>
+
+<section class="social" id="social">
+    <h2>🌐 Follow KCC BARDAHA</h2>
+ 
+    <p>Stay connected with our cricket team!</p>
+ 
+    <div class="social-buttons">
+ 
+        <a
+          class="facebook"
+          href="https://www.facebook.com/"
+          target="_blank"
+          rel="noopener noreferrer">
+          📘 Facebook
+        </a>
+ 
+        <a
+          class="youtube"
+          href="https://www.youtube.com/"
+          target="_blank"
+          rel="noopener noreferrer">
+          ▶️ YouTube
+        </a>
+ 
+    </div>
+</section>
+ 
+<footer>
+    <p>© <span id="year"></span> KCC BARDAHA</p>
+    <p>Made with ❤️ for Cricket Lovers</p>
+</footer>
+ 
+<script>
+ 
+// KCC BARDAHA PLAYERS
+ 
+const players = [
+    {
+        id: 1,
+        name: "Aman AK47",
+        role: "Captain & All-Rounder",
+        badge: "👑 CAPTAIN"
+    },
+    {
+        id: 2,
+        name: "Manikant Akela",
+        role: "Vice-Captain & Bowler",
+        badge: "⭐ VICE-CAPTAIN"
+    },
+    {
+        id: 3,
+        name: "Ankit Piku",
+        role: "Bowler"
+    },
+    {
+        id: 4,
+        name: "Abhishek Sheku",
+        role: "All-Rounder"
+    },
+    {
+        id: 5,
+        name: "Deepak Rishi",
+        role: "All-Rounder"
+    },
+    {
+        id: 6,
+        name: "Raaz",
+        role: "Not specified"
+    },
+    {
+        id: 7,
+        name: "Raghu Lefty",
+        role: "Not specified"
+    },
+    {
+        id: 8,
+        name: "Prince Priya",
+        role: "Not specified"
+    },
+    {
+        id: 9,
+        name: "Akaash",
+        role: "Not specified"
+    },
+    {
+        id: 10,
+        name: "Raja",
+        role: "Not specified"
+    },
+    {
+        id: 11,
+        name: "Pawan",
+        role: "Not specified"
+    }
+];
+ 
+const storageKey = "kccBardahaStatsV1";
+ 
+let performances = [];
+
+try {
+    const saved = localStorage.getItem(storageKey);
+    if (saved) {
+        performances = JSON.parse(saved);
+    }
+} catch (error) {
+    console.warn("Could not load saved statistics.", error);
+}
+ 
+// CREATE PLAYER CARDS
+ 
+function createPlayerCards() {
+    const container = document.getElementById("playerCards");
+ 
+    players.forEach(player => {
+        const card = document.createElement("div");
+        card.className = "player-card";
+ 
+        const avatar = document.createElement("div");
+        avatar.className = "avatar";
+        avatar.textContent = "🏏";
+ 
+        const name = document.createElement("h3");
+        name.textContent = player.name;
+ 
+        const role = document.createElement("p");
+        role.className = "role";
+        role.textContent = player.role;
+ 
+        card.appendChild(avatar);
+ 
+        if (player.badge) {
+            const badge = document.createElement("div");
+            badge.className = "badge";
+            badge.textContent = player.badge;
+            card.appendChild(badge);
+        }
+ 
+        card.appendChild(name);
+        card.appendChild(role);
+ 
+        const button = document.createElement("button");
+        button.type = "button";
+        button.textContent = "View Statistics";
+ 
+        button.addEventListener("click", () => {
+            document.getElementById("statsPlayer").value =
+                String(player.id);
+ 
+            showStats();
+ 
+            document.getElementById("statistics")
+                .scrollIntoView({ behavior: "smooth" });
+        });
+ 
+        card.appendChild(button);
+        container.appendChild(card);
+    });
+}
+ 
+// CREATE PLAYER DROPDOWNS
+ 
+function createDropdowns() {
+    const statsSelect = document.getElementById("statsPlayer");
+    const matchSelect = document.getElementById("matchPlayer");
+ 
+    players.forEach(player => {
+        statsSelect.add(new Option(player.name, player.id));
+        matchSelect.add(new Option(player.name, player.id));
+    });
+}
+ 
+// CALCULATE PLAYER STATISTICS
+ 
+function calculateStats(playerId) {
+    const matches = performances.filter(
+        match => match.playerId === playerId
+    );
+ 
+    const total = {
+        matches: matches.length,
+        runs: 0,
+        balls: 0,
+        fours: 0,
+        sixes: 0,
+        wickets: 0,
+        ballsBowled: 0,
+        runsConceded: 0,
+        dismissals: 0,
+        highestScore: 0
+    };
+ 
+    matches.forEach(match => {
+        total.runs += match.runs;
+        total.balls += match.balls;
+        total.fours += match.fours;
+        total.sixes += match.sixes;
+        total.wickets += match.wickets;
+        total.ballsBowled += match.ballsBowled;
+        total.runsConceded += match.runsConceded;
+        total.dismissals += match.dismissed;
+ 
+        total.highestScore = Math.max(
+            total.highestScore,
+            match.runs
+        );
+    });
+ 
+    total.average = total.dismissals > 0
+        ? (total.runs / total.dismissals).toFixed(2)
+        : "N/A";
+ 
+    total.strikeRate = total.balls > 0
+        ? ((total.runs / total.balls) * 100).toFixed(2)
+        : "N/A";
+ 
+    total.economy = total.ballsBowled > 0
+        ? ((total.runsConceded / total.ballsBowled) * 6).toFixed(2)
+        : "N/A";
+ 
+    return total;
+}
+ 
+// SHOW PLAYER STATISTICS
+ 
+function showStats() {
+    const playerId = Number(
+        document.getElementById("statsPlayer").value
+    );
+
+    const stats = calculateStats(playerId);
+    const output = document.getElementById("statsOutput");
+
+    output.innerHTML = `
+        <div class="stat"><strong>${stats.matches}</strong><span>Matches</span></div>
+        <div class="stat"><strong>${stats.runs}</strong><span>Runs</span></div>
+        <div class="stat"><strong>${stats.highestScore}</strong><span>Highest Score</span></div>
+        <div class="stat"><strong>${stats.average}</strong><span>Average</span></div>
+        <div class="stat"><strong>${stats.strikeRate}</strong><span>Strike Rate</span></div>
+        <div class="stat"><strong>${stats.fours}</strong><span>Fours</span></div>
+        <div class="stat"><strong>${stats.sixes}</strong><span>Sixes</span></div>
+        <div class="stat"><strong>${stats.wickets}</strong><span>Wickets</span></div>
+        <div class="stat"><strong>${stats.economy}</strong><span>Economy</span></div>
+    `;
+}
+
+function saveMatch() {
+    const performance = {
+        playerId: Number(document.getElementById("matchPlayer").value),
+        runs: Number(document.getElementById("runs").value) || 0,
+        balls: Number(document.getElementById("balls").value) || 0,
+        fours: Number(document.getElementById("fours").value) || 0,
+        sixes: Number(document.getElementById("sixes").value) || 0,
+        wickets: Number(document.getElementById("wickets").value) || 0,
+        ballsBowled: Number(document.getElementById("ballsBowled").value) || 0,
+        runsConceded: Number(document.getElementById("runsConceded").value) || 0,
+        dismissed: Number(document.getElementById("dismissed").value)
+    };
+
+    performances.push(performance);
+
+    try {
+        localStorage.setItem(storageKey, JSON.stringify(performances));
+        document.getElementById("message").textContent =
+            "Match performance saved successfully!";
+    } catch (error) {
+        document.getElementById("message").textContent =
+            "Could not save match performance.";
+        console.warn("Could not save statistics.", error);
+    }
+
+    showStats();
+}
+
+createPlayerCards();
+createDropdowns();
+showStats();
+
+document.getElementById("statsPlayer")
+    .addEventListener("change", showStats);
+
+document.getElementById("saveMatch")
+    .addEventListener("click", saveMatch);
+
+document.getElementById("year").textContent = new Date().getFullYear();
+
+</script>
+</body>
+</html>
+    }
+} catch (error) {
+    console.warn("Could not load saved statistics.", error);
+}
+ 
+// CREATE PLAYER CARDS
+ 
+function createPlayerCards() {
+    const container = document.getElementById("playerCards");
+ 
+    players.forEach(player => {
+        const card = document.createElement("div");
+        card.className = "player-card";
+ 
+        const avatar = document.createElement("div");
+        avatar.className = "avatar";
+        avatar.textContent = "🏏";
+ 
+        const name = document.createElement("h3");
+        name.textContent = player.name;
+ 
+        const role = document.createElement("p");
+        role.className = "role";
+        role.textContent = player.role;
+ 
+        card.appendChild(avatar);
+ 
+        if (player.badge) {
+            const badge = document.createElement("div");
+            badge.className = "badge";
+            badge.textContent = player.badge;
+            card.appendChild(badge);
+        }
+ 
+        card.appendChild(name);
+        card.appendChild(role);
+ 
+        const button = document.createElement("button");
+        button.type = "button";
+        button.textContent = "View Statistics";
+ 
+        button.addEventListener("click", () => {
+            document.getElementById("statsPlayer").value =
+                String(player.id);
+ 
+            showStats();
+ 
+            document.getElementById("statistics")
+                .scrollIntoView({ behavior: "smooth" });
+        });
+ 
+        card.appendChild(button);
+        container.appendChild(card);
+    });
+}
+ 
+// CREATE PLAYER DROPDOWNS
+ 
+function createDropdowns() {
+    const statsSelect = document.getElementById("statsPlayer");
+    const matchSelect = document.getElementById("matchPlayer");
+ 
+    players.forEach(player => {
+        statsSelect.add(new Option(player.name, player.id));
+        matchSelect.add(new Option(player.name, player.id));
+    });
+}
+ 
+// CALCULATE PLAYER STATISTICS
+ 
+function calculateStats(playerId) {
+    const matches = performances.filter(
+        match => match.playerId === playerId
+    );
+ 
+    const total = {
+        matches: matches.length,
+        runs: 0,
+        balls: 0,
+        fours: 0,
+        sixes: 0,
+        wickets: 0,
+        ballsBowled: 0,
+        runsConceded: 0,
+        dismissals: 0,
+        highestScore: 0
+    };
+ 
+    matches.forEach(match => {
+        total.runs += match.runs;
+        total.balls += match.balls;
+        total.fours += match.fours;
+        total.sixes += match.sixes;
+        total.wickets += match.wickets;
+        total.ballsBowled += match.ballsBowled;
+        total.runsConceded += match.runsConceded;
+        total.dismissals += match.dismissed;
+ 
+        total.highestScore = Math.max(
+            total.highestScore,
+            match.runs
+        );
+    });
+ 
+    total.average = total.dismissals > 0
+        ? (total.runs / total.dismissals).toFixed(2)
+        : "N/A";
+ 
+    total.strikeRate = total.balls > 0
+        ? ((total.runs / total.balls) * 100).toFixed(2)
+        : "N/A";
+ 
+    total.economy = total.ballsBowled > 0
+        ? ((total.runsConceded / total.ballsBowled) * 6).toFixed(2)
+        : "N/A";
+ 
+    return total;
+}
+ 
+// SHOW PLAYER STATISTICS
+ 
+function showStats() {
+    const playerId = Number(
+        document.getElementById("statsPlayer").value
